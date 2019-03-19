@@ -1,5 +1,3 @@
-# Units
-
 All units which end in `_MP` are the multiplayer variants however not all units have a `_MP` 
 variant meaning the multiplayer variant is the same as the singleplayer variant.
 

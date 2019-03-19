@@ -1,10 +1,10 @@
-- [Usage](Usage.md)
+- [Usage](Usage)
 - Modding
-	- [Mapping](Mapping.md)
-	- [Map Names](Map-Names.md)
-	- [Unit Names](Unit-Names.md)
-	- [Unit Classes](Unit-Classes.md)
+	- [Mapping](Mapping)
+	- [Map Names](Map-Names)
+	- [Unit Names](Unit-Names)
+	- [Unit Classes](Unit-Classes)
 - Miscellaneous
-	- [Dokreplayx](Dokreplayx.md)
-	- [The Repository](The-Repository.md)
+	- [Dokreplayx](Dokreplayx)
+	- [The Repository](The-Repository)
 - [Credits](Credits)

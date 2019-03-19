@@ -1,5 +1,3 @@
-# Credits
-
 Mod created by SSSS with community additions by the following:
 
 __More Maps:__

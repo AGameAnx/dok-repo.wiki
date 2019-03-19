@@ -1,5 +1,3 @@
-# The Repository
-
 The More Maps repository is the place where both layouts and patches can be loaded from using the 
 `/layout`, `\l`, `/patch` and `/p` commands. Layouts must go into the `layouts` folder and patches
 must go into the `patches` folder. The argument of the command should be the name of the file without

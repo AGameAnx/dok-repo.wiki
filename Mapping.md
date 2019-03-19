@@ -1,9 +1,7 @@
-# Deserts of Kharak Mapping Tutorial
-
 In order to create custom maps you need the More Maps mod. Find the install directory of DoK `(Steam Client->Library->Right Click Deserts of Kharak->Properties...->Local Files->Browse Local Files)`. Then goto `Data/Managed/maps` (location for easy manual installation) where you should see a bunch of `.dokmap` files. To create the map mod modify the map file that belongs to the map you want to change. After each change to the file you only need to restart the level, you don't have to restart the whole game.
 
-Map Layout Format
-======
+## Map Layout Format
+
 The layout of maps are stored in XML, this is the XML for Kalash Wreck with Fathership:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -119,8 +117,7 @@ The layout of maps are stored in XML, this is the XML for Kalash Wreck with Fath
 
 `<spawns>`, `<resources>`, `<artifacts>`, `<ezs>`, `<units>` and `<blockers>` are optional. Positive x points towards 90 degrees in sensors while positive z points towards 0 degrees in sensors. `team="0"` is shown as `Team 1` in game while `team="1"` is shown as `Team 2` in game.
 
-Calculating Object Locations
-======
+## Calculating Object Locations
 
 The problem now is how do you know what coordinates to give objects? Doing this by trial and error would take far too long. First setup some spawn points like this:
 
@@ -168,8 +165,8 @@ The measuring tool should show the x and y distances as well as the direct dista
 
 These are another way to do things, it can be a quicker way than the above method if you are able to generate such a grid. The PowerPoint shows how to make one.
 
-Community Map Tools & Tutorials
-======
+## Community Map Tools & Tutorials
+
 | Name | Authors | Description
 | ---- | ------- | -----------
 | [Layout Trigonometry Calculator](https://docs.google.com/spreadsheets/d/18sfTI52rmCuiPYDxbEvSLlov7KUSy49SlSkl22KOWAc/edit#gid=0) | FrostyTeeth | A spreadsheet to batch calculate rotations around a point across multiple different coordinates

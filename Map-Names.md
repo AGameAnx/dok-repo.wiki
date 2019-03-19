@@ -1,5 +1,3 @@
-# Map Names
-
 These are the ID's used internally by DoK. Note that the ID alone is not enough for uniquely 
 identify a map since both the FFA and team mode map for Torin Crater have the same name.
 

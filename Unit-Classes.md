@@ -1,5 +1,3 @@
-# Unit Classes
-
 Unit classes are used by blockers when specifying what units can and cannot pass through them.
 
 | Unit Class       | Value      |

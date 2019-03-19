@@ -1,7 +1,6 @@
-# Usage
 This page explains how to use the mods features.
 
-## Commands
+# Commands
 Use commands in a multiplayer lobby once everyone has joined the lobby (calling any of the these commands with `<name>` being `none` will clear the layout or patch.)
 
 | Command                    | Description
@@ -28,7 +27,7 @@ Use commands in a multiplayer lobby once everyone has joined the lobby (calling 
 | **/ps**                    | alias for **/patches**
 | **/help**                  | show the help page
 
-## Settings
+# Settings
 __Zoom:__
 The value in `Data/Managed/settings/zoom.txt` is the amount to increase the max zoom by. 
 The default is 0 meaning your zoom is the same as vanilla. For reference, your vanilla max zoom is 1500.
@@ -39,11 +38,11 @@ __Enemy Sensors:__
 The default for Mac is `off` since its most common on Mac. `on` is default for PC.
 You have to restart the game to update this setting.
 
-## Replays
+# Replays
 To share replays, share the `.dokreplay` and the `.dokreplayx` file with the same name.
 The `.dokreplayx` file contains the layout and patch used on the map so that replays have the required information to work.
 
-## Map Names
+# Map Names
 Map names now have the format of `<map name> [<min players>,<max players>]`.
 For example, `Kalash Site [2,6]` means that the map can be played with any number between 2 and 6 players.
 The map will change depending in the number of players so that you may play a 1v1, 2v2 or 3v3 without having extra resource patches (unless there are uneven teams).

@@ -1,6 +1,4 @@
-# The dokreplayx Format
-
-Binary file format for storing replay data as one file.
+The `.dokreplayx` format is a binary file format for storing replay data as one file.
 
 | Field Name    | Length          | Description
 | ------------- | --------------: | -----------
