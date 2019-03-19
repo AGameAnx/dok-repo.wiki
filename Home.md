@@ -5,13 +5,13 @@ A layout is a file which describes the positioning of objects on a map. These ca
 
 ## Contents
 
-- [Usage](Usage.md)
+- [Usage](Usage)
 - Modding
-	- [Mapping](Modding/Mapping.md)
-	- [Map Names](Modding/Map Names.md)
-	- [Unit Names](Modding/Unit Names.md)
-	- [Unit Classes](Modding/Unit Classes.md)
+	- [Mapping](Modding/Mapping)
+	- [Map Names](Modding/Map%20Names)
+	- [Unit Names](Modding/Unit%20Names)
+	- [Unit Classes](Modding/Unit%20Classes)
 - Miscellaneous
-	- [Dokreplayx](Miscellaneous/Dokreplayx.md)
-	- [The Repository](Miscellaneous/The Repository.md)
-- [Credits](Credits.md)
+	- [Dokreplayx](Miscellaneous/Dokreplayx)
+	- [The Repository](Miscellaneous/The%20Repository)
+- [Credits](Credits)
